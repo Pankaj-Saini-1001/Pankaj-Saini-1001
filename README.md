@@ -23,7 +23,7 @@ I built a local task tracker for a team of 4+. Angular computed signals keep the
 
 ## Explore my code
 
-[View my Angular portfolio on GitHub](https://github.com/Pankaj-Saini-1001/portfolio_angular) or [try the IVR demo](https://pankaj-saini-1001.github.io/portfolio_angular/#projects). The demo simulates keypad responses without placing a call.
+[View my Angular portfolio on GitHub](https://github.com/Pankaj-Saini-1001/portfolio_angular) or [try the demo](https://pankaj-saini-1001.github.io/portfolio_angular/#projects). The demo simulates keypad responses without placing a call.
 
 ---
 
